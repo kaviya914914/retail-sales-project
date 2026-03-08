@@ -1,0 +1,201 @@
+order_id,employee_name,department,product,store,sales,units_sold,bonus_percent,sale_date,total_revenue,total_bonus
+1,Bob,Toys,Laptop,Houston,1274.0,3.0,0.0,2024-03-09,3822.0,0.0
+2,Karen,Electronics,Shirt,Chicago,1274.0,1.0,5.0,2024-06-09,1274.0,63.7
+3,Eva,Home,Phone,NY,1274.0,2.0,0.0,2024-09-07,2548.0,0.0
+4,John,Home,Tablet,NY,686.0,1.0,0.0,2024-07-20,686.0,0.0
+5,Linda,Books,Laptop,NY,1274.0,3.0,5.0,2024-09-01,3822.0,63.7
+6,Karen,Books,Toy Car,Chicago,97.0,1.0,0.0,2024-12-15,97.0,0.0
+7,Karen,Toys,Toy Car,LA,1274.0,1.0,0.0,2024-08-01,1274.0,0.0
+8,Karen,Toys,Laptop,Houston,1274.0,3.0,10.0,2024-11-02,3822.0,127.4
+9,Mike,Home,Book,Houston,1274.0,1.0,0.0,2024-10-22,1274.0,0.0
+10,Chris,Clothing,Tablet,Houston,1274.0,3.0,0.0,2024-02-22,3822.0,0.0
+11,Karen,Books,Toy Car,Miami,1274.0,1.0,0.0,2024-05-09,1274.0,0.0
+12,Karen,Toys,Laptop,NY,1760.0,2.0,5.0,2024-05-02,3520.0,88.0
+13,Jane,Clothing,Phone,Houston,1406.0,1.0,10.0,2024-02-25,1406.0,140.6
+14,Eva,Toys,Laptop,Houston,1274.0,1.0,10.0,2024-06-13,1274.0,127.4
+15,Linda,Electronics,Toy Car,Chicago,1274.0,1.0,5.0,2024-04-23,1274.0,63.7
+16,Chris,Clothing,Phone,LA,686.0,3.0,10.0,2024-04-17,2058.0,68.6
+17,Mike,Clothing,Shirt,Houston,1296.0,3.0,5.0,2024-02-13,3888.0,64.8
+18,Eva,Toys,Book,LA,1274.0,3.0,0.0,2024-11-09,3822.0,0.0
+19,Linda,Electronics,Laptop,Houston,1274.0,2.0,5.0,2024-05-05,2548.0,63.7
+20,Eva,Home,Toy Car,Chicago,577.0,3.0,0.0,2024-05-09,1731.0,0.0
+21,Chris,Home,Toy Car,Houston,717.0,3.0,10.0,2024-01-16,2151.0,71.7
+22,Linda,Clothing,Phone,Chicago,1747.0,1.0,0.0,2024-08-04,1747.0,0.0
+23,Mike,Clothing,Tablet,LA,1274.0,1.0,0.0,2024-11-20,1274.0,0.0
+24,Mike,Clothing,Toy Car,Houston,1274.0,1.0,0.0,2024-05-09,1274.0,0.0
+25,Jane,Electronics,Book,Houston,1274.0,2.0,10.0,2024-07-02,2548.0,127.4
+26,Chris,Home,Sofa,Houston,680.0,1.0,0.0,2024-08-20,680.0,0.0
+27,Chris,Electronics,Laptop,NY,1274.0,1.0,10.0,2024-04-01,1274.0,127.4
+28,Mike,Toys,Sofa,LA,1936.0,1.0,5.0,2024-07-28,1936.0,96.8
+29,Bob,Toys,Sofa,LA,773.0,3.0,10.0,2024-06-07,2319.0,77.3
+30,Eva,Electronics,Laptop,NY,1274.0,3.0,5.0,2024-04-01,3822.0,63.7
+31,Mike,Books,Laptop,LA,1349.0,1.0,0.0,2024-10-08,1349.0,0.0
+32,John,Books,Sofa,LA,1274.0,2.0,0.0,2024-07-26,2548.0,0.0
+33,John,Books,Toy Car,LA,1274.0,1.0,5.0,2024-05-05,1274.0,63.7
+34,David,Toys,Sofa,Chicago,1274.0,2.0,10.0,2024-05-12,2548.0,127.4
+35,Eva,Books,Book,LA,457.0,1.0,0.0,2024-02-05,457.0,0.0
+36,David,Books,Phone,Miami,1274.0,1.0,10.0,2024-02-04,1274.0,127.4
+37,Alice,Books,Sofa,Chicago,464.0,3.0,5.0,2024-03-28,1392.0,23.2
+38,Linda,Toys,Sofa,Chicago,1038.0,1.0,0.0,2024-06-17,1038.0,0.0
+39,Chris,Books,Tablet,LA,210.0,2.0,0.0,2024-12-28,420.0,0.0
+40,David,Electronics,Laptop,LA,1274.0,1.0,0.0,2024-03-21,1274.0,0.0
+41,Alice,Electronics,Laptop,Houston,1274.0,1.0,10.0,2024-12-16,1274.0,127.4
+42,Linda,Electronics,Laptop,Miami,241.0,1.0,0.0,2024-05-08,241.0,0.0
+43,Eva,Toys,Laptop,NY,1914.0,2.0,0.0,2024-03-26,3828.0,0.0
+44,Bob,Clothing,Toy Car,Houston,1274.0,1.0,0.0,2024-02-07,1274.0,0.0
+45,Alice,Home,Shirt,NY,1274.0,1.0,0.0,2024-07-01,1274.0,0.0
+46,Eva,Home,Shirt,NY,1274.0,1.0,10.0,2024-07-04,1274.0,127.4
+47,Linda,Electronics,Book,Miami,1949.0,3.0,0.0,2024-05-15,5847.0,0.0
+48,Jane,Electronics,Book,Chicago,1274.0,1.0,0.0,2024-11-14,1274.0,0.0
+49,Linda,Electronics,Sofa,NY,1274.0,3.0,10.0,2024-12-13,3822.0,127.4
+50,Bob,Electronics,Phone,NY,1061.0,1.0,10.0,2024-03-13,1061.0,106.1
+51,John,Clothing,Sofa,Houston,1274.0,2.0,0.0,2024-08-19,2548.0,0.0
+52,Bob,Home,Laptop,LA,274.0,2.0,10.0,2024-08-10,548.0,27.4
+53,Alice,Clothing,Tablet,NY,1605.0,2.0,5.0,2024-07-28,3210.0,80.25
+54,Chris,Home,Book,Miami,1274.0,2.0,0.0,2024-07-04,2548.0,0.0
+55,Alice,Toys,Tablet,LA,1274.0,1.0,10.0,2024-03-27,1274.0,127.4
+56,David,Toys,Laptop,Chicago,1838.0,1.0,0.0,2024-06-07,1838.0,0.0
+57,Linda,Clothing,Tablet,Miami,1274.0,2.0,0.0,2024-06-14,2548.0,0.0
+58,Alice,Toys,Tablet,Miami,1274.0,1.0,10.0,2024-10-06,1274.0,127.4
+59,Linda,Clothing,Sofa,Miami,1505.0,3.0,0.0,2024-11-08,4515.0,0.0
+60,Mike,Toys,Phone,LA,1274.0,1.0,0.0,2024-08-28,1274.0,0.0
+61,Eva,Toys,Toy Car,NY,1274.0,1.0,0.0,2024-03-14,1274.0,0.0
+62,Alice,Clothing,Shirt,Chicago,1369.0,1.0,0.0,2024-01-12,1369.0,0.0
+63,Mike,Electronics,Tablet,Miami,1664.0,3.0,0.0,2024-10-03,4992.0,0.0
+64,Bob,Electronics,Tablet,Chicago,470.0,1.0,0.0,2024-10-23,470.0,0.0
+65,John,Books,Tablet,NY,1274.0,3.0,5.0,2024-02-27,3822.0,63.7
+66,Jane,Electronics,Toy Car,Miami,1274.0,1.0,0.0,2024-05-25,1274.0,0.0
+67,Karen,Toys,Laptop,NY,1274.0,1.0,5.0,2024-09-09,1274.0,63.7
+68,John,Electronics,Toy Car,NY,1274.0,2.0,10.0,2024-10-18,2548.0,127.4
+69,Alice,Toys,Sofa,Chicago,247.0,1.0,0.0,2024-07-05,247.0,0.0
+70,Alice,Books,Laptop,Houston,1274.0,1.0,0.0,2024-06-02,1274.0,0.0
+71,David,Clothing,Toy Car,Houston,1830.0,1.0,10.0,2024-11-23,1830.0,183.0
+72,Jane,Books,Sofa,Houston,1274.0,1.0,0.0,2024-08-02,1274.0,0.0
+73,Jane,Books,Laptop,Miami,97.0,1.0,10.0,2024-11-11,97.0,9.7
+74,Mike,Clothing,Phone,Miami,631.0,1.0,5.0,2024-01-26,631.0,31.55
+75,Chris,Electronics,Book,NY,1962.0,1.0,10.0,2024-12-25,1962.0,196.2
+76,Bob,Home,Sofa,Houston,1274.0,3.0,0.0,2024-06-19,3822.0,0.0
+77,Karen,Clothing,Shirt,Miami,1662.0,2.0,10.0,2024-06-26,3324.0,166.2
+78,Eva,Books,Phone,Miami,1302.0,1.0,0.0,2024-01-06,1302.0,0.0
+79,David,Toys,Toy Car,Chicago,1223.0,3.0,10.0,2024-11-02,3669.0,122.3
+80,Eva,Electronics,Toy Car,Miami,334.0,3.0,10.0,2024-09-09,1002.0,33.4
+81,Linda,Home,Shirt,Chicago,1274.0,3.0,10.0,2024-06-10,3822.0,127.4
+82,Chris,Books,Book,Houston,1240.0,2.0,10.0,2024-07-13,2480.0,124.0
+83,Chris,Home,Toy Car,Chicago,1274.0,1.0,10.0,2024-05-25,1274.0,127.4
+84,Linda,Electronics,Shirt,Houston,1899.0,3.0,5.0,2024-11-09,5697.0,94.95
+85,Mike,Electronics,Phone,Houston,1274.0,3.0,0.0,2024-06-27,3822.0,0.0
+86,Linda,Books,Sofa,LA,1274.0,1.0,0.0,2024-08-28,1274.0,0.0
+87,Linda,Books,Tablet,LA,757.0,2.0,10.0,2024-10-09,1514.0,75.7
+88,John,Toys,Shirt,LA,1777.0,3.0,10.0,2024-01-18,5331.0,177.7
+89,Karen,Clothing,Toy Car,Miami,1576.0,1.0,0.0,2024-04-16,1576.0,0.0
+90,Bob,Electronics,Phone,NY,1514.0,1.0,0.0,2024-02-21,1514.0,0.0
+91,Linda,Electronics,Tablet,LA,1945.0,2.0,5.0,2024-06-02,3890.0,97.25
+92,John,Home,Book,Houston,1510.0,3.0,5.0,2024-10-18,4530.0,75.5
+93,Alice,Electronics,Toy Car,NY,1448.0,3.0,5.0,2024-02-08,4344.0,72.4
+94,David,Toys,Laptop,Chicago,1274.0,2.0,0.0,2024-09-18,2548.0,0.0
+95,Karen,Home,Toy Car,NY,1274.0,1.0,0.0,2024-04-15,1274.0,0.0
+96,Bob,Electronics,Shirt,Houston,1274.0,3.0,0.0,2024-08-07,3822.0,0.0
+97,Mike,Toys,Toy Car,NY,1274.0,1.0,10.0,2024-04-28,1274.0,127.4
+98,Linda,Home,Book,Chicago,639.0,2.0,10.0,2024-02-16,1278.0,63.9
+99,Bob,Books,Toy Car,NY,1274.0,1.0,5.0,2024-02-22,1274.0,63.7
+100,Bob,Home,Shirt,LA,1274.0,1.0,0.0,2024-07-22,1274.0,0.0
+101,Mike,Electronics,Sofa,LA,1274.0,1.0,0.0,2024-06-24,1274.0,0.0
+102,Chris,Clothing,Toy Car,NY,960.0,1.0,5.0,2024-08-26,960.0,48.0
+103,David,Electronics,Book,LA,323.0,1.0,10.0,2024-03-26,323.0,32.3
+104,David,Home,Tablet,Houston,1274.0,1.0,0.0,2024-03-06,1274.0,0.0
+105,Karen,Electronics,Phone,LA,1300.0,1.0,10.0,2024-11-02,1300.0,130.0
+106,John,Electronics,Laptop,LA,186.0,3.0,5.0,2024-01-10,558.0,9.3
+107,Chris,Electronics,Laptop,LA,1274.0,1.0,10.0,2024-10-04,1274.0,127.4
+108,Chris,Books,Sofa,Chicago,1390.0,2.0,0.0,2024-05-16,2780.0,0.0
+109,Mike,Clothing,Laptop,Houston,1274.0,1.0,5.0,2024-08-11,1274.0,63.7
+110,Mike,Home,Tablet,Miami,1274.0,1.0,0.0,2024-04-09,1274.0,0.0
+111,Karen,Toys,Shirt,NY,1274.0,3.0,0.0,2024-09-27,3822.0,0.0
+112,Jane,Home,Tablet,Chicago,1274.0,3.0,0.0,2024-01-25,3822.0,0.0
+113,Linda,Books,Phone,LA,1274.0,1.0,5.0,2024-06-28,1274.0,63.7
+114,Mike,Electronics,Sofa,Houston,1101.0,1.0,10.0,2024-08-24,1101.0,110.1
+115,Alice,Electronics,Book,NY,934.0,1.0,10.0,2024-11-26,934.0,93.4
+116,Bob,Clothing,Tablet,Chicago,481.0,1.0,0.0,2024-12-23,481.0,0.0
+117,David,Home,Laptop,Chicago,952.0,3.0,5.0,2024-03-09,2856.0,47.6
+118,Bob,Home,Laptop,Houston,1274.0,3.0,0.0,2024-02-08,3822.0,0.0
+119,David,Books,Tablet,LA,1274.0,1.0,10.0,2024-11-17,1274.0,127.4
+120,Bob,Home,Shirt,NY,1492.0,1.0,0.0,2024-09-14,1492.0,0.0
+121,Karen,Toys,Laptop,Miami,1274.0,3.0,0.0,2024-03-24,3822.0,0.0
+122,Chris,Books,Toy Car,LA,327.0,2.0,0.0,2024-05-27,654.0,0.0
+123,David,Home,Tablet,Houston,1274.0,1.0,10.0,2024-02-15,1274.0,127.4
+124,Jane,Home,Shirt,Miami,1274.0,2.0,5.0,2024-01-10,2548.0,63.7
+125,Eva,Toys,Toy Car,LA,1274.0,3.0,0.0,2024-07-26,3822.0,0.0
+126,Mike,Electronics,Laptop,LA,67.0,3.0,0.0,2024-08-21,201.0,0.0
+127,Bob,Electronics,Laptop,Miami,81.0,3.0,10.0,2024-06-19,243.0,8.1
+128,Jane,Toys,Tablet,Chicago,1274.0,1.0,0.0,2024-07-25,1274.0,0.0
+129,John,Books,Book,NY,1274.0,1.0,0.0,2024-05-05,1274.0,0.0
+130,Karen,Home,Toy Car,Miami,1274.0,2.0,10.0,2024-09-03,2548.0,127.4
+131,Linda,Books,Sofa,NY,1314.0,1.0,10.0,2024-02-18,1314.0,131.4
+132,Chris,Books,Phone,LA,1431.0,2.0,5.0,2024-01-05,2862.0,71.55
+133,Jane,Books,Shirt,NY,1274.0,1.0,0.0,2024-07-24,1274.0,0.0
+134,Bob,Books,Toy Car,Miami,1529.0,1.0,10.0,2024-03-03,1529.0,152.9
+135,Bob,Home,Phone,Chicago,1274.0,3.0,10.0,2024-10-19,3822.0,127.4
+136,David,Books,Phone,Chicago,1274.0,1.0,0.0,2024-06-24,1274.0,0.0
+137,Karen,Home,Phone,Chicago,1898.0,3.0,0.0,2024-09-06,5694.0,0.0
+138,Alice,Home,Book,NY,1358.0,1.0,10.0,2024-10-18,1358.0,135.8
+139,Mike,Clothing,Laptop,Chicago,255.0,2.0,0.0,2024-12-01,510.0,0.0
+140,David,Toys,Laptop,Houston,1897.0,1.0,5.0,2024-11-22,1897.0,94.85
+141,Jane,Electronics,Toy Car,NY,1274.0,2.0,0.0,2024-11-18,2548.0,0.0
+142,John,Books,Sofa,NY,1274.0,2.0,10.0,2024-10-07,2548.0,127.4
+143,Mike,Clothing,Shirt,Miami,300.0,2.0,0.0,2024-09-25,600.0,0.0
+144,Jane,Toys,Phone,Chicago,531.0,2.0,0.0,2024-12-08,1062.0,0.0
+145,Bob,Clothing,Tablet,NY,1834.0,1.0,0.0,2024-12-10,1834.0,0.0
+146,Karen,Clothing,Tablet,Houston,1274.0,1.0,5.0,2024-08-13,1274.0,63.7
+147,Eva,Clothing,Tablet,Houston,917.0,3.0,10.0,2024-07-17,2751.0,91.7
+148,Karen,Toys,Sofa,Chicago,1286.0,1.0,10.0,2024-12-12,1286.0,128.6
+149,Eva,Home,Phone,Houston,1274.0,1.0,10.0,2024-09-15,1274.0,127.4
+150,David,Books,Tablet,Chicago,1274.0,1.0,0.0,2024-08-06,1274.0,0.0
+151,Alice,Home,Tablet,NY,1274.0,3.0,10.0,2024-07-14,3822.0,127.4
+152,Mike,Books,Sofa,Chicago,1274.0,2.0,0.0,2024-11-26,2548.0,0.0
+153,Mike,Electronics,Tablet,Chicago,921.0,2.0,0.0,2024-02-06,1842.0,0.0
+154,John,Books,Shirt,LA,136.0,1.0,5.0,2024-11-15,136.0,6.8
+155,Karen,Home,Shirt,NY,1274.0,1.0,0.0,2024-06-12,1274.0,0.0
+156,Mike,Home,Sofa,LA,1274.0,1.0,0.0,2024-08-12,1274.0,0.0
+157,Eva,Electronics,Book,Chicago,1274.0,1.0,0.0,2024-10-03,1274.0,0.0
+158,Chris,Electronics,Laptop,Chicago,1274.0,2.0,10.0,2024-05-01,2548.0,127.4
+159,Bob,Books,Laptop,Chicago,1274.0,3.0,0.0,2024-12-15,3822.0,0.0
+160,Jane,Clothing,Sofa,Houston,1274.0,2.0,0.0,2024-10-05,2548.0,0.0
+161,Eva,Clothing,Book,Houston,914.0,3.0,10.0,2024-09-14,2742.0,91.4
+162,Jane,Toys,Sofa,Miami,1274.0,2.0,0.0,2024-06-02,2548.0,0.0
+163,John,Books,Laptop,Miami,1274.0,1.0,10.0,2024-07-18,1274.0,127.4
+164,Alice,Toys,Toy Car,Houston,1277.0,1.0,0.0,2024-05-18,1277.0,0.0
+165,David,Home,Sofa,NY,1928.0,1.0,10.0,2024-07-25,1928.0,192.8
+166,Eva,Toys,Sofa,LA,241.0,2.0,0.0,2024-02-20,482.0,0.0
+167,Eva,Home,Tablet,LA,997.0,3.0,0.0,2024-08-13,2991.0,0.0
+168,Bob,Home,Phone,NY,1274.0,3.0,0.0,2024-11-16,3822.0,0.0
+169,Mike,Books,Tablet,Miami,1908.0,2.0,5.0,2024-12-11,3816.0,95.4
+170,Jane,Electronics,Laptop,Chicago,1274.0,2.0,10.0,2024-03-17,2548.0,127.4
+171,Bob,Clothing,Toy Car,LA,1613.0,1.0,0.0,2024-01-07,1613.0,0.0
+172,John,Home,Tablet,Chicago,1367.0,1.0,0.0,2024-12-24,1367.0,0.0
+173,Jane,Clothing,Laptop,LA,138.0,2.0,5.0,2024-06-01,276.0,6.9
+174,Bob,Toys,Sofa,Houston,1274.0,1.0,0.0,2024-10-01,1274.0,0.0
+175,Alice,Home,Laptop,Chicago,1274.0,2.0,0.0,2024-06-03,2548.0,0.0
+176,Alice,Electronics,Sofa,LA,1616.0,3.0,10.0,2024-02-02,4848.0,161.6
+177,Bob,Home,Book,Miami,1274.0,1.0,0.0,2024-09-06,1274.0,0.0
+178,Jane,Electronics,Book,LA,1274.0,2.0,0.0,2024-12-14,2548.0,0.0
+179,Jane,Home,Shirt,Miami,1274.0,3.0,0.0,2024-07-10,3822.0,0.0
+180,Jane,Books,Book,Houston,1274.0,1.0,10.0,2024-11-15,1274.0,127.4
+181,Linda,Books,Toy Car,Miami,1274.0,1.0,5.0,2024-04-28,1274.0,63.7
+182,Alice,Toys,Tablet,Miami,1274.0,3.0,10.0,2024-10-24,3822.0,127.4
+183,Mike,Home,Laptop,Miami,1274.0,1.0,10.0,2024-11-18,1274.0,127.4
+184,Chris,Electronics,Phone,Chicago,1869.0,1.0,5.0,2024-08-07,1869.0,93.45
+185,Chris,Home,Toy Car,Chicago,1087.0,1.0,0.0,2024-06-06,1087.0,0.0
+186,Jane,Home,Book,Houston,1274.0,1.0,0.0,2024-11-14,1274.0,0.0
+187,Linda,Clothing,Sofa,LA,1274.0,1.0,0.0,2024-12-09,1274.0,0.0
+188,Eva,Home,Shirt,Chicago,1274.0,1.0,10.0,2024-01-22,1274.0,127.4
+189,Mike,Electronics,Book,LA,1274.0,1.0,0.0,2024-11-28,1274.0,0.0
+190,David,Books,Phone,NY,1274.0,1.0,10.0,2024-06-20,1274.0,127.4
+191,David,Clothing,Toy Car,NY,1274.0,2.0,0.0,2024-10-27,2548.0,0.0
+192,Eva,Books,Phone,NY,1274.0,1.0,0.0,2024-02-12,1274.0,0.0
+193,Jane,Home,Tablet,LA,1775.0,2.0,5.0,2024-03-10,3550.0,88.75
+194,Jane,Clothing,Tablet,Miami,1510.0,1.0,0.0,2024-01-10,1510.0,0.0
+195,Chris,Home,Shirt,LA,1390.0,2.0,5.0,2024-02-02,2780.0,69.5
+196,Eva,Toys,Sofa,LA,1274.0,1.0,0.0,2024-08-06,1274.0,0.0
+197,John,Home,Book,NY,1274.0,2.0,10.0,2024-04-11,2548.0,127.4
+198,Mike,Books,Phone,NY,609.0,2.0,0.0,2024-08-14,1218.0,0.0
+199,Linda,Clothing,Tablet,LA,1353.0,1.0,0.0,2024-05-10,1353.0,0.0
+200,Linda,Books,Laptop,LA,124.0,1.0,5.0,2024-06-25,124.0,6.2
